@@ -109,3 +109,14 @@ A natural **_Visionary_** and _**Communicator**_, the first leader of Afya, the 
 * **Clothing:** Elegant and loose
 * **Gender Presentation:** Androgynous
 * **Miscellaneous:** Always carries a herb belt, filled with essential and beneficial herbs
+
+***
+
+## Shabbul
+### Attributes
+* **Pronouns:** She/Her
+* **Occupation:** Founder of Isowo
+* **Skin Tone:** Pale ivory
+* **Eye Color:** Dark brown
+* **Hairstyle:** Wolf cut in a ponytail
+* **Hair Color:** Dark brown
