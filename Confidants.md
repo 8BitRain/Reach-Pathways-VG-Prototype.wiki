@@ -110,6 +110,9 @@ A natural **_Visionary_** and _**Communicator**_, the first leader of Afya, the 
 * **Gender Presentation:** Androgynous
 * **Miscellaneous:** Always carries a herb belt, filled with essential and beneficial herbs
 
+### Background
+A natural **_Innovator_** and **_Communicator_**, the first leader of Kahraba, the Tech Guild. Though Itek was brash and impulsive, their mind was ever expanding, achieving convenience and information at the tips of Imosha's fingers. 
+
 ***
 
 ## Shabbul
@@ -120,3 +123,31 @@ A natural **_Visionary_** and _**Communicator**_, the first leader of Afya, the 
 * **Eye Color:** Dark brown
 * **Hairstyle:** Wolf cut in a ponytail
 * **Hair Color:** Dark brown
+* **Height:** 5'6"
+* **Body Type:** Lanky
+* **Clothing:** Elegant and Loose
+* **Presentation:** Androgynous
+* **Miscellaneous:** Always carries a herb belt, filled with essential and beneficial herbs
+
+### Background
+A natural **_Strategist_** and **_Communicator_**, the first leader Isowo, the Business Guild. Calm and cool-headed, Shabbul knew what it meant to lack, so she spent her whole earnings securing trade and commerce for Imosha.
+
+***
+
+## Mayet
+### Attributes
+* **Pronouns:** She/Her
+* **Occupation:** Founder of Shemu
+* **Skin tone:** Pale ivory
+* **Eye color:** Dark brown
+* **Hairstyle:** Wolf cut in a ponytail
+* **Hair Color:** Dark brown
+* **Height:** 5'6"
+* **Body Type:** Lanky
+* **Clothing:** Elegant and loose
+* **Gender Presentation:** Androgynous
+* **Miscellaneous:** Androgynous
+
+## Background
+A natural **_Collaborator_** and _**Communicator**_, the first leader of Shemu, the Agriculture Guild. a non-nonsense, steadfast woman, Mayet works tirelessly to feed a nation and strategize for lasting food security. 
+
